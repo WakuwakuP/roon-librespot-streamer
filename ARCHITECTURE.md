@@ -97,7 +97,7 @@ librespot \
 - HTTP ストリームとして配信
 
 **Technology Stack:**
-- Node.js 18
+- Node.js 26
 - Express.js (HTTP サーバー)
 - FFmpeg (オーディオエンコーディング)
 
@@ -138,7 +138,7 @@ ffmpeg \
 
 **Base Images:**
 - Builder stage: `rust:1.75-slim` (librespot のビルド)
-- Runtime stage: `node:18-slim` (サーバー実行)
+- Runtime stage: `node:26.15.0-slim` (サーバー実行)
 
 **Exposed Ports:**
 - 3000: HTTP ストリーミングポート (設定可能)

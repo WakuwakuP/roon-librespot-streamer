@@ -30,7 +30,7 @@ RUN git config --global http.sslVerify false && \
 	cargo build --release --no-default-features --features "native-tls,with-libmdns"
 
 # Final stage
-FROM node:18-slim
+FROM node:26.15.0-slim
 
 # Install runtime dependencies
 RUN apt-get update && apt-get install -y \
